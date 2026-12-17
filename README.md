@@ -23,7 +23,7 @@ Software engineer in Toronto. I build developer tools in Emacs Lisp, Clojure, Ru
 
 ### Rust command-line tools
 
-- [rust-awscli](https://github.com/conao3/rust-awscli): fast, output-compatible Rust reimplementation of the AWS CLI v2
+- [rust-awscli](https://github.com/conao3/rust-awscli): fast, output-compatible Rust reimplementation of the AWS CLI v2 (about 200× faster than `aws` against a local endpoint)
 - [rust-chrome-devtools](https://github.com/conao3/rust-chrome-devtools): tool to run Chrome DevTools MCP with isolated Chrome profiles
 - [rust-cljember](https://github.com/conao3/rust-cljember): warm nREPL and changed-namespace test runs for Clojure AI coding agents
 
