@@ -35,7 +35,7 @@ Software engineer in Toronto. I build developer tools in Emacs Lisp, Clojure, Ru
 
 <p>
   <a href="https://github.com/conao3">
-    <img height="160px" src="https://github-readme-stats.vercel.app/api?username=conao3&show_icons=true&theme=dracula" alt="GitHub stats" />
+    <img height="160px" src="https://github-readme-stats.vercel.app/api?username=conao3&show_icons=true&theme=dracula&custom_title=conao3" alt="GitHub stats" />
   </a>
   <a href="https://github.com/conao3">
     <img height="160px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=conao3&layout=compact&show_icons=true&theme=dracula" alt="Top languages" />
